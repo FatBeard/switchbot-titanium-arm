@@ -23,7 +23,7 @@ The arm geometry is derived from `2507_push_arm_pickup.stp` by **Alumania**.
 
 ## This project
 
-- The modified geometry (socket enlarged by 0.05 mm, collar removed, in `cad/`) is a derivative and **stays under the terms above**: personal DIY repair use only, no commercial use.
+- The modified geometry (D socket enlarged from 3.00/2.40 mm to 3.05/2.55 mm, collar removed, in `cad/`) is a derivative and **stays under the terms above**: personal DIY repair use only, no commercial use.
 - The MIT licence in `LICENSE` covers only the scripts and documentation written by this project's author, not the geometry.
 - This is not an official SwitchBot part and is not affiliated with SwitchBot.
 - The original STP is not redistributed in this repo.
