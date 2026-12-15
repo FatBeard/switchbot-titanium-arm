@@ -30,4 +30,4 @@ The arm geometry is derived from `2507_push_arm_pickup.stp` by **Alumania**.
 
 ## Permission from Alumania
 
-_Pending. The original page does not address redistribution of the files or of modified versions. Permission has been requested (see `docs/permission-request.md`). Record the reply, date and any requested credit/licence wording here._
+_Pending. The original page does not address redistribution of the files or of modified versions. Permission was requested on 2026-12-15 via the Alumania contact form, asking for CC BY 4.0 or, as a fallback, CC BY-NC-SA 4.0 (see `docs/permission-request.md`). Record the reply, date and any requested credit/licence wording here._
