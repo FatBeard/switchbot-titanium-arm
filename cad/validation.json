@@ -1,0 +1,25 @@
+{
+  "filename": "arm_notched_collarless_metal_v3.step",
+  "sha256": "08d27d03d90e28b717012e990628d793ae2b10cd4e73afe66a84aa89a7297a7f",
+  "overall_mm": [
+    12.2000002,
+    17.4000002,
+    3.9500000000000015
+  ],
+  "volume_mm3": 686.7108130566953,
+  "body_and_socket_length_mm": 3.95,
+  "socket_diameter_mm": 3.05,
+  "socket_flat_to_curve_mm": 2.55,
+  "removed_collar_height_mm": 1.85,
+  "removed_volume_mm3": 16.70216379226975,
+  "notch_unchanged": true,
+  "checks": [
+    "valid single solid",
+    "STEP roundtrip",
+    "mm units",
+    "watertight consistently wound mesh",
+    "only geometry above body removed",
+    "nominal shaft clearance"
+  ],
+  "status": "Collarless prototype for JLC review. Housing support/spacing must be restored and physically checked; separate collar not included."
+}
