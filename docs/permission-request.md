@@ -8,6 +8,9 @@ Alumania 様
 
 はじめまして。「スイッチボットの押せないアームを交換手順」のページで公開されている 2507_push_arm_pickup.stp を利用させていただき、大変助かっております。ありがとうございます。
 
+- 元ページ: https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/
+- 元データ: https://alumania.net/info/3d_model_glb/2507_push_arm_pickup.stp
+
 私は個人の DIY 修理として、このデータを元にチタン (SLM) 製のアームを作りました。計測したシャフトに合わせてソケットを直径 3.05 mm・D カット幅 2.55 mm(元データは 3.00 mm・2.40 mm)に広げ、カラー部分を除いた派生形状です。JLC3DP で 4 個製作したところ、4 個ともぴったり装着でき、問題なく動作しています。
 
 同じ修理を考えている方の役に立てばと思い、この改変データを GitHub でオープンソースとして公開し、JLC3DP の 3D Models 共有プラットフォームにも登録して、他の方が注文できるようにしたいと考えております(登録者には JLC3DP から少額のクーポンが付与されます)。
@@ -30,6 +33,9 @@ Alumania 様
 Dear Alumania,
 
 Thank you for publishing 2507_push_arm_pickup.stp on your page about replacing the SwitchBot Bot's arm. It has been very helpful.
+
+- Your page: https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/
+- Original file: https://alumania.net/info/3d_model_glb/2507_push_arm_pickup.stp
 
 For my own DIY repair I made a titanium (SLM) arm derived from your data: the D-shaped socket is enlarged to 3.05 mm diameter and 2.55 mm flat-to-curve (your original is 3.00 mm and 2.40 mm) to match my measured shaft, and the collar is removed. I had 4 made by JLC3DP, and all 4 fit snugly and work well.
 
