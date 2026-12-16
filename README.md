@@ -2,11 +2,17 @@
 
 A titanium (TC4, SLM) replacement push-and-pull-notch arm for the original battery SwitchBot Bot.
 
-![Installed arm](images/installed.jpg)
-![Delivered parts](images/delivered.jpg)
-<!-- TODO(user): add images/installed.jpg and images/delivered.jpg. Preview below until then. -->
+<img src="images/installed.jpg" width="420" alt="Titanium arm installed in a SwitchBot Bot on a light switch">
+
+| As delivered (front) | As delivered (back) | Lining up with the D-shaped shaft | Fitted to the shaft |
+|---|---|---|---|
+| <img src="images/delivered.jpg" width="160" alt="Titanium arm, front face"> | <img src="images/delivered-back.jpg" width="160" alt="Titanium arm, back face"> | <img src="images/shaft-fit.jpg" width="200" alt="Arm next to the gearmotor's D-shaped output shaft"> | <img src="images/installed-angle.jpg" width="170" alt="Arm fitted on the shaft, gearmotor lifted out of the Bot"> |
+
+<details><summary>CAD preview</summary>
 
 ![CAD preview](cad/preview.svg)
+
+</details>
 
 ## Status
 
