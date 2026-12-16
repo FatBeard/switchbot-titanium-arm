@@ -52,5 +52,3 @@ Before you start, wiggle the arm by hand. If it isn't cracked near the shaft, so
 
 20. **Run it from the app before remounting.** Before sticking the Bot back in place, trigger it from the SwitchBot app a few times. Check that the arm swings freely, doesn't rub on the case, and returns to rest.
 21. **Remount and test on the real switch or button.** Make sure it presses fully. This arm has been tested as a push button only. If you use the Add-on pull string, check that it hooks into the notch, and inspect the string regularly: the titanium notch edges may cut through it over time.
-
-<!-- TODO(user): add or correct anything you did differently, e.g. how the cover opened and the screwdriver type and size. -->
