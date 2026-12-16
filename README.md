@@ -10,6 +10,12 @@ Based on [alumania's original arm design](https://alumania.net/info/diy/スイ�
 |---|---|---|---|
 | <img src="images/delivered.jpg" width="160" alt="Titanium arm, front face"> | <img src="images/delivered-back.jpg" width="160" alt="Titanium arm, back face"> | <img src="images/shaft-fit.jpg" width="200" alt="Arm next to the gearmotor's D-shaped output shaft"> | <img src="images/installed-angle.jpg" width="170" alt="Arm fitted on the shaft, gearmotor lifted out of the Bot"> |
 
+## How to order
+
+**Order on JLC3DP:** [Titanium Replacement Arm for SwitchBot Bot (TC4)](https://jlc3dp.com/3d-models/detail/MX16693-Titanium-Replacement-Arm-for-SwitchBot-Bot-%28TC4%29). Open the shared model page and order it with the settings below.
+
+SLM (Metal), Titanium TC4, Silver Gray, no finish, no thread, about 5 days. Full settings: [docs/ordering-jlc3dp.md](docs/ordering-jlc3dp.md).
+
 ### 3D view
 
 Drag to rotate and scroll to zoom. This is a simplified mesh for viewing only; to order, use the STEP file. For a full-page view, open [`cad/arm_3d_view.stl`](cad/arm_3d_view.stl).
@@ -6494,12 +6500,6 @@ endsolid arm
 - D socket: 3.05 mm round, 2.55 mm flat-to-curve; fits a shaft measured at 3.00 / 2.50 mm
 - Notch for the Add-on pull string, with a 0.45 mm entrance. Pull mode is untested; see the warning above.
 - File: `cad/arm_notched_collarless_metal_v3.step` (the exact file ordered)
-
-## How to order
-
-**Order on JLC3DP:** [Titanium Replacement Arm for SwitchBot Bot (TC4)](https://jlc3dp.com/3d-models/detail/MX16693-Titanium-Replacement-Arm-for-SwitchBot-Bot-%28TC4%29). Open the shared model page and order it with the settings below.
-
-SLM (Metal), Titanium TC4, Silver Gray, no finish, no thread, about 5 days. Full settings: [docs/ordering-jlc3dp.md](docs/ordering-jlc3dp.md).
 
 ## Fit warning
 
