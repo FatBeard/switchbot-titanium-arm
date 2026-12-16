@@ -6497,6 +6497,8 @@ endsolid arm
 
 ## How to order
 
+**Order on JLC3DP:** [Titanium Replacement Arm for SwitchBot Bot (TC4)](https://jlc3dp.com/3d-models/detail/MX16693-Titanium-Replacement-Arm-for-SwitchBot-Bot-%28TC4%29). Open the shared model page and order it with the settings below.
+
 SLM (Metal), Titanium TC4, Silver Gray, no finish, no thread, about 5 days. Full settings: [docs/ordering-jlc3dp.md](docs/ordering-jlc3dp.md).
 
 ## Fit warning
