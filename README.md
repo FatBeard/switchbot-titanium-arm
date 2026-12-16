@@ -6516,7 +6516,7 @@ Fitting the arm means opening the Bot and taking the motor assembly out:
 5. Swap the arm. The arm's flat must line up with the shaft's flat. Press the arm on; it should be firm but not forced.
 6. Reassemble and test from the app before remounting the Bot.
 
-**Full step-by-step guide:** [docs/installation.md](docs/installation.md), based on [Alumania's teardown](https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/).
+**Full step-by-step guide:** [docs/installation.md](docs/installation.md), based on [alumania's teardown](https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/).
 
 ## Rebuild from source
 
@@ -6525,7 +6525,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 .venv/bin/python scripts/build_all.py
 ```
 
-The build writes to `build/` and checks the result is geometrically identical to `cad/`.
+Use Python 3.9–3.12; CadQuery 2.5.2 may not install on newer versions. The build writes to `build/` and checks the result is geometrically identical to `cad/`.
 
 ## Credits and licence
 

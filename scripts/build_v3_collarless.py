@@ -57,7 +57,7 @@ report = {'filename': name + '.step', 'sha256': hashlib.sha256((OUT / (name + '.
  'socket_diameter_mm': 3.05, 'socket_flat_to_curve_mm': 2.55, 'removed_collar_height_mm': 1.85,
  'removed_volume_mm3': removed.Volume(), 'notch_unchanged': True,
  'checks': ['valid single solid', 'STEP roundtrip', 'mm units', 'watertight consistently wound mesh', 'only geometry above body removed', 'nominal shaft clearance'],
- 'status': 'Collarless prototype for JLC review. Housing support/spacing must be restored and physically checked; separate collar not included.'}
+ 'status': 'Ordered in TC4 from JLC3DP: 4 of 4 from one batch fit and work as a push button, with no collar or spacer. Pull mode is untested.'}
 (OUT / 'validation.json').write_text(json.dumps(report, indent=2))
 cq.exporters.export(s, str(OUT / 'preview.svg'), opt={'width': 800, 'height': 550, 'projectionDir': (0.4, -1, 1.5), 'showAxes': False, 'showHidden': False})
 print(json.dumps(report, indent=2))

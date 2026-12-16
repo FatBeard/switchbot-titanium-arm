@@ -1,8 +1,7 @@
 # Design history
 
-1. **Original** - Alumania's `2507_push_arm_pickup.stp`.
-2. **Notched** - added the pull notch (0.45 mm entrance).
-3. **V2 socket enlarged** - D-socket set to 3.05 / 2.55 mm for a measured 3.00 / 2.50 mm shaft (0.025 mm clearance per side).
-4. **V3 collar removed** - the 1.85 mm projecting collar was cut off, leaving 12.2 x 17.4 x 3.95 mm. This is the part ordered in TC4.
+1. **Original:** alumania's `2507_push_arm_pickup.stp` (in `source/`). This is their arm with the T-shaped pull notch (0.45 mm entrance), a D-socket of 3.00 mm / 2.40 mm flat-to-curve, and a projecting shaft collar. Overall 12.2 x 17.4 x 5.8 mm.
+2. **V2, socket enlarged:** the D-socket is enlarged to 3.05 / 2.55 mm, giving 0.025 mm of clearance per side on a shaft measured at 3.00 / 2.50 mm. Nothing else changed. Script: `scripts/build_v2_metal_fit.py`.
+3. **V3, collar removed:** the 1.85 mm projecting collar is cut off, leaving 12.2 x 17.4 x 3.95 mm. The outline and notch are unchanged. This is the part ordered in TC4 (`cad/`). Script: `scripts/build_v3_collarless.py`.
 
-The collar originally fits a housing recess; removing it removed that locating feature. In use, no collar or spacer turned out to be needed.
+On the original, the collar sits in a recess in the housing. Removing it was expected to need a spacer to hold the arm in place along the shaft, but in use the arm stayed put without a collar or spacer.

@@ -1,13 +1,13 @@
 # Installing the titanium arm
 
-This procedure follows Alumania's teardown guide, adapted for the titanium arm:
+This procedure follows alumania's teardown guide, adapted for the titanium arm:
 https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/
 
 It applies to the original battery-powered SwitchBot Bot. It is not an official SwitchBot procedure, and you do it at your own risk. Opening the case almost certainly voids any warranty.
 
 ## Why the arm breaks
 
-Alumania's explanation, which they say is a guess: on each press the arm rotates past 90°, and nothing senses the end of travel. The motor stalls against the button until it reaches its torque limit. That loads the arm's shaft socket every time. After about 2–3 years at 1–2 presses a day, the plastic cracks around the shaft, and the Bot stops pressing even though the motor still runs.
+alumania's explanation, which they say is a guess: on each press the arm rotates past 90°, and nothing senses the end of travel. The motor stalls against the button until it reaches its torque limit. That loads the arm's shaft socket every time. After about 2–3 years at 1–2 presses a day, the plastic cracks around the shaft, and the Bot stops pressing even though the motor still runs.
 
 Before you start, wiggle the arm by hand. If it isn't cracked near the shaft, something else is probably wrong, and a new arm may not fix it.
 
