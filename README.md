@@ -16,7 +16,7 @@ Based on [alumania's original arm design](https://alumania.net/info/diy/スイ�
 
 SLM (Metal), Titanium TC4, Silver Gray, no finish, no thread, about 5 days. Full settings: [docs/ordering-jlc3dp.md](docs/ordering-jlc3dp.md).
 
-### 3D view
+## 3D view
 
 Drag to rotate and scroll to zoom. This is a simplified mesh for viewing only; to order, use the STEP file. For a full-page view, open [`cad/arm_3d_view.stl`](cad/arm_3d_view.stl).
 
