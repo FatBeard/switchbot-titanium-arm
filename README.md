@@ -1,6 +1,6 @@
 # SwitchBot Bot titanium arm
 
-A titanium (TC4, SLM) replacement push-and-pull-notch arm for the original battery SwitchBot Bot.
+A titanium (TC4, SLM) replacement arm for the original battery SwitchBot Bot. It is tested as a push button only.
 
 <img src="images/installed.jpg" width="420" alt="Titanium arm installed in a SwitchBot Bot on a light switch">
 
@@ -6479,13 +6479,18 @@ endsolid arm
 
 ## Status
 
-4 arms were printed in TC4 by JLC3DP in one batch. All 4 fit the Bot's shaft snugly, needed no collar or spacer, and work.
+4 arms were printed in TC4 by JLC3DP in one batch. All 4 fit the Bot's shaft snugly, needed no collar or spacer, and work **as a push button**.
+
+> [!WARNING]
+> **Pull mode (the Add-on string) is untested.** The arm keeps the original's T-shaped notch, which is where SwitchBot's **Add-on** hooks on. The Add-on is a self-adhesive tab that sticks to the switch and has a short loop of plastic string. With the string looped into the notch, the Bot can pull the switch back as well as push it, so in "Switch mode" it can turn a rocker switch both on and off.
+>
+> The original plastic arm wears along with the string. Titanium doesn't, and the notch edges are only deburred, so with repeated use the metal may cut or fray through the plastic string. This hasn't been tested. If you use pull mode, check the string often, or smooth and round the edges of the notch first.
 
 ## Specs
 
 - 17.4 x 12.2 x 3.95 mm, 0.69 cm3
 - D socket: 3.05 mm round, 2.55 mm flat-to-curve; fits a shaft measured at 3.00 / 2.50 mm
-- Pull notch with 0.45 mm entrance
+- Notch for the Add-on pull string, with a 0.45 mm entrance. Pull mode is untested; see the warning above.
 - File: `cad/arm_notched_collarless_metal_v3.step` (the exact file ordered)
 
 ## How to order
