@@ -8,6 +8,8 @@ A titanium (TC4, SLM) replacement push-and-pull-notch arm for the original batte
 |---|---|---|---|
 | <img src="images/delivered.jpg" width="160" alt="Titanium arm, front face"> | <img src="images/delivered-back.jpg" width="160" alt="Titanium arm, back face"> | <img src="images/shaft-fit.jpg" width="200" alt="Arm next to the gearmotor's D-shaped output shaft"> | <img src="images/installed-angle.jpg" width="170" alt="Arm fitted on the shaft, gearmotor lifted out of the Bot"> |
 
+**View in 3D:** open [`cad/arm_3d_view.stl`](cad/arm_3d_view.stl) on GitHub to rotate and zoom the part in your browser. That file is a lightweight mesh for viewing only. To order, use the STEP file.
+
 <details><summary>CAD preview</summary>
 
 ![CAD preview](cad/preview.svg)
@@ -35,8 +37,16 @@ SLM (Metal), Titanium TC4, Silver Gray, no finish, no thread, about 5 days. Full
 
 ## Installation
 
-Remove the battery, line up the arm's flat with the shaft's flat, and press on gently while supporting the hub. Then test it moving with no load.
-<!-- TODO(user): add steps specific to your unit. -->
+Fitting the arm means opening the Bot and taking the motor assembly out:
+
+1. Remove the battery.
+2. Remove the white frame.
+3. Unplug the motor and separate the two boards. The boards are held together with tape; the second board is held in with 3 screws.
+4. Lift out the motor and gearbox.
+5. Swap the arm. The arm's flat must line up with the shaft's flat. Press the arm on; it should be firm but not forced.
+6. Reassemble and test from the app before remounting the Bot.
+
+**Full step-by-step guide:** [docs/installation.md](docs/installation.md), based on [Alumania's teardown](https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/).
 
 ## Rebuild from source
 
