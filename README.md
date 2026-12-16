@@ -2,6 +2,8 @@
 
 A titanium (TC4, SLM) replacement arm for the original battery SwitchBot Bot. It is tested as a push button only.
 
+Based on [alumania's original arm design](https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/) (CC BY 4.0).
+
 <img src="images/installed.jpg" width="420" alt="Titanium arm installed in a SwitchBot Bot on a light switch">
 
 | As delivered (front) | As delivered (back) | Lining up with the D-shaped shaft | Fitted to the shaft |
@@ -6518,7 +6520,6 @@ Fitting the arm means opening the Bot and taking the motor assembly out:
 
 ```
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
-# download source/2507_push_arm_pickup.stp, see source/README.md
 .venv/bin/python scripts/build_all.py
 ```
 
@@ -6526,7 +6527,12 @@ The build writes to `build/` and checks the result is geometrically identical to
 
 ## Credits and licence
 
-Geometry derives from Alumania's work; see [NOTICE.md](NOTICE.md). Commercial use is banned by the original author. This project is not affiliated with SwitchBot. MIT applies only to the scripts and docs.
+Original 3D data: **alumania**, from their [arm replacement article](https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/). It's used and modified here under CC BY 4.0, with their permission.
+
+- The 3D files, photos and docs are licensed [CC BY 4.0](LICENSE-CC-BY-4.0.txt). If you share them, credit alumania (with a link to the article above) and this project.
+- The scripts are licensed [MIT](LICENSE).
+- See [NOTICE.md](NOTICE.md) for details and the list of changes.
+- This project is not affiliated with SwitchBot.
 
 ## Disclaimer
 

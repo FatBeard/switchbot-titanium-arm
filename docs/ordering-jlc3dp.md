@@ -20,4 +20,4 @@ Settings used for the 4 parts that were made and tested:
 
 > Please keep the D-shaped socket (3.05 mm diameter / 2.55 mm flat-to-curve, for a 3.00 / 2.50 mm shaft) open and deburred. The pull-notch entrance is 0.45 mm wide: please keep it open and deburred. Confirm standard support removal/cleanup. Do not modify fit-critical geometry without consultation.
 
-JLC3DP model page: pending the original author's permission.
+JLC3DP model page: coming soon.

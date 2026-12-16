@@ -2,10 +2,9 @@ MIT License
 
 Copyright (c) 2026 FatBeard
 
-This licence covers ONLY the scripts and documentation written by this
-project's author. It does NOT cover the arm geometry (cad/ and anything built
-from it), which derives from Alumania's work and remains under the terms in
-NOTICE.md.
+This licence covers ONLY the scripts in scripts/. The 3D geometry, photos
+and documentation are licensed under CC BY 4.0 (see LICENSE-CC-BY-4.0.txt
+and NOTICE.md).
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of the scripts and documentation covered above, to deal in them without

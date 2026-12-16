@@ -1,10 +1,8 @@
 # Source geometry
 
-The build needs Alumania's `2507_push_arm_pickup.stp`, which is **not** included in this repo (it is gitignored).
+`2507_push_arm_pickup.stp` is alumania's original arm with the pull notch. It is included here, under CC BY 4.0 with alumania's permission; see [NOTICE.md](../NOTICE.md).
 
-Download it for personal use from:
-https://alumania.net/info/3d_model_glb/2507_push_arm_pickup.stp
+- Original 3D data: **alumania**, https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/
+- Original download: https://alumania.net/info/3d_model_glb/2507_push_arm_pickup.stp
 
-Page: https://alumania.net/info/diy/スイッチボットの押せないアームを交換手順/36335/
-
-and save it here as `source/2507_push_arm_pickup.stp`. See [NOTICE.md](../NOTICE.md) for the terms.
+`scripts/build_all.py` builds the titanium arm from this file.

@@ -1,6 +1,6 @@
 """Step 1: V2 notched arm with the D-socket enlarged to fit the measured shaft.
 
-Input : source/2507_push_arm_pickup.stp (Alumania; download separately, see source/README.md)
+Input : source/2507_push_arm_pickup.stp (alumania, CC BY 4.0; included in the repo)
 Output: build/v2/arm_with_notch_metal_fit_v2.{step,stl}, audit json, preview svg
 Run from anywhere; paths are relative to the repo root.
 """
@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / 'source' / '2507_push_arm_pickup.stp'
 OUT = ROOT / 'build' / 'v2'
 if not SRC.exists():
-    sys.exit(f'Missing {SRC}. Download 2507_push_arm_pickup.stp from Alumania (see source/README.md).')
+    sys.exit(f'Missing {SRC}. It is included in the repo; check your checkout (see source/README.md).')
 OUT.mkdir(parents=True, exist_ok=True)
 
 # D-shaped socket. Measured shaft: 3.00 mm round diameter, 2.50 mm flat-to-opposite-curve.
